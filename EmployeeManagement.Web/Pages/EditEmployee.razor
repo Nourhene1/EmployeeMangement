@@ -1,0 +1,111 @@
+﻿@page "/editemployee/{id}"
+@using EmployeeManagement.Models
+@using EmployeeManagement.Web.ViewModels
+@inherits EditEmployeeBase
+
+<EditForm Model="@EditEmployeeModel" OnValidSubmit="HandleValidSubmit">
+    <h3>Edit Employee</h3>
+    <hr />
+
+    <DataAnnotationsValidator/>
+    <ValidationSummary />
+
+    <!-- FIRST NAME -->
+    <div class="form-group row">
+        <label for="firstName" class="col-sm-2 col-form-label">First Name</label>
+        <div class="col-sm-10">
+            <InputText id="firstName"
+                       class="form-control"
+                       placeholder="First Name"
+                       @bind-Value="EditEmployeeModel.FirstName" />
+
+            <ValidationMessage For="@(() => EditEmployeeModel.FirstName)" />
+        </div>
+    </div>
+
+    <!-- LAST NAME -->
+    <div class="form-group row">
+        <label for="lastName" class="col-sm-2 col-form-label">Last Name</label>
+        <div class="col-sm-10">
+            <InputText id="lastName"
+                       class="form-control"
+                       placeholder="Last Name"
+                       @bind-Value="EditEmployeeModel.LastName" />
+
+            <ValidationMessage For="@(() => EditEmployeeModel.LastName)" />
+        </div>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="form-group row">
+        <label for="email" class="col-sm-2 col-form-label">Email</label>
+        <div class="col-sm-10">
+            <InputText id="email"
+                       class="form-control"
+                       placeholder="Email"
+                       @bind-Value="EditEmployeeModel.Email" />
+
+            <ValidationMessage For="@(() => EditEmployeeModel.Email)" />
+        </div>
+    </div>
+
+    <!-- CONFIRM EMAIL -->
+    <div class="form-group row">
+        <label for="confirmEmail" class="col-sm-2 col-form-label">Confirm Email</label>
+        <div class="col-sm-10">
+            <InputText id="confirmEmail"
+                       class="form-control"
+                       placeholder="Confirm Email"
+                       @bind-Value="EditEmployeeModel.ConfirmEmail" />
+
+            <ValidationMessage For="@(() => EditEmployeeModel.ConfirmEmail)" />
+        </div>
+    </div>
+
+    <!-- DEPARTMENT -->
+    <div class="form-group row">
+        <label for="department" class="col-sm-2 col-form-label">Department</label>
+
+        <div class="col-sm-10">
+            <InputSelect id="department"
+                         class="form-control"
+                         @bind-Value="EditEmployeeModel.DepartmentId">
+
+                @foreach (var dept in Departments)
+                {
+                    <option value="@dept.DepartmentId">@dept.DepartmentName</option>
+                }
+
+            </InputSelect>
+        </div>
+    </div>
+
+    <!-- GENDER -->
+    <div class="form-group row">
+        <label for="gender" class="col-sm-2 col-form-label">Gender</label>
+        <div class="col-sm-10">
+
+            <InputSelect @bind-Value="EditEmployeeModel.Gender"
+                         class="form-control">
+
+                @foreach (var gender in Enum.GetValues(typeof(Gender)))
+                {
+                    <option value="@gender">@gender</option>
+                }
+
+            </InputSelect>
+        </div>
+    </div>
+
+    <!-- DATE OF BIRTH -->
+    <div class="form-group row">
+        <label for="dateOfBirth" class="col-sm-2 col-form-label">Date Of Birth</label>
+        <div class="col-sm-10">
+            <InputDate @bind-Value="EditEmployeeModel.DateOfBirth" class="form-control" />
+        </div>
+    </div>
+
+    <!-- SUBMIT BUTTON -->
+    <button class="btn btn-primary" type="submit">Submit</button>
+    <button class="btn btn-danger" type="button" @onclick="Delete_Click"> Delete </button>
+</EditForm>

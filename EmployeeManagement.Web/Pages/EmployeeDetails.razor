@@ -1,0 +1,50 @@
+﻿@page "/EmployeeDetails/{id}"
+@using EmployeeManagement.Models
+@inherits EmployeeDetailsBase
+
+@if (Employee == null || Employee.Department == null)
+{
+    <div class="spinner">Loading...</div>
+}
+else
+{
+    <div class="row justify-content-center m-3">
+        <div class="col-sm-8">
+            <div class="card">
+
+                <div class="card-header">
+                    <h1>@Employee.FirstName @Employee.LastName</h1>
+                </div>
+
+                <div class="card-body text-center">
+
+                    <img class="card-img-top img-thumbnail"
+                         src="@Employee.PhotoPath"
+                         style="max-width:180px;" />
+
+                    <h4><b>ID :</b> @Employee.EmployeeId</h4>
+                    <h4><b>Email :</b> @Employee.Email</h4>
+                    <h4><b>Gender :</b> @Employee.Gender</h4>
+
+                    <h4>
+                        <b>Date of Birth :</b>
+                        @Employee.DateOfBirth.ToShortDateString()
+                    </h4>
+
+                    <h4>
+                        <b>Department :</b>
+                        @Employee.Department.DepartmentName
+                    </h4>
+
+                </div>
+
+                <div class="card-footer text-center">
+                    <a href="/EmployeeList" class="btn btn-secondary m-1">Back</a>
+                    <a href="@($"EditEmployee/{Employee.EmployeeId}")" class="btn btn-warning m-1">Edit</a>
+                    <a href="#" class="btn btn-danger m-1">Delete</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+}

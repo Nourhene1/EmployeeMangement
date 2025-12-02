@@ -1,0 +1,10 @@
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\EmployeeManagement.Models.dll
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\EmployeeManagement.Models.pdb
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\EmployeeManagement.Models.csproj.AssemblyReference.cache
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\EmployeeManagement.Models.csproj.CoreCompileInputs.cache
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\EmployeeManagement.Models.dll
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\EmployeeManagement.Models.pdb
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\AutoMapper.dll
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\AutoMapper.pdb
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\AutoMapper.xml
+C:\Users\Msi\source\repos\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\Employee.4483E687.Up2Date

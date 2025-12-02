@@ -1,0 +1,398 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\createemployeebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\createemployeebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\createemployee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\createemployee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\deleteemployee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\deleteemployee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\deleteemployeebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\deleteemployeebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\editemployeebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\editemployeebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\employeelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\employeelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\editemployee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\editemployee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\employeedetailsbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\employeedetailsbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\viewmodels\\editemployeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\viewmodels\\editemployeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\models\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\models\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\employeemanagement.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\employeemanagement.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9252C4-03A6-4D97-BE94-8CD5B78A8869}|EmployeeManagement.Models\\EmployeeManagement.Models.csproj|C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\employeemanagement.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9252C4-03A6-4D97-BE94-8CD5B78A8869}|EmployeeManagement.Models\\EmployeeManagement.Models.csproj|solutionrelative:employeemanagement.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\employeedetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\employeedetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\services\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\services\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\msi\\source\\repos\\employeemanagement.web\\employeemanagement.web\\pages\\employeelistbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23F8FF3-7D6D-45B9-9D59-531A66E96D3C}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\employeelistbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB9252C4-03A6-4D97-BE94-8CD5B78A8869}|EmployeeManagement.Models\\EmployeeManagement.Models.csproj|C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\employeemanagement.models\\departement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB9252C4-03A6-4D97-BE94-8CD5B78A8869}|EmployeeManagement.Models\\EmployeeManagement.Models.csproj|solutionrelative:employeemanagement.models\\departement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateEmployeeBase.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\CreateEmployeeBase.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\CreateEmployeeBase.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\CreateEmployeeBase.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\CreateEmployeeBase.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:01:16.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateEmployee.razor",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\CreateEmployee.razor",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\CreateEmployee.razor",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\CreateEmployee.razor",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\CreateEmployee.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T17:08:35.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "EmployeeManagement.Web\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T17:10:41.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeleteEmployee.razor",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\DeleteEmployee.razor",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\DeleteEmployee.razor",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\DeleteEmployee.razor",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\DeleteEmployee.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T18:53:38.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteEmployeeBase.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\DeleteEmployeeBase.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\DeleteEmployeeBase.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\DeleteEmployeeBase.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\DeleteEmployeeBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:54:56.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditEmployeeBase.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EditEmployeeBase.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\EditEmployeeBase.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EditEmployeeBase.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\EditEmployeeBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:26:49.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeList.razor",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeList.razor",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\EmployeeList.razor",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeList.razor",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\EmployeeList.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T14:43:04.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:35:09.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditEmployee.razor",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EditEmployee.razor",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\EditEmployee.razor",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EditEmployee.razor",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\EditEmployee.razor",
+              "ViewState": "AgIAAF0AAAAAAAAAAIAwwG4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T15:23:37.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EditEmployeeModel.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\ViewModels\\EditEmployeeModel.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\ViewModels\\EditEmployeeModel.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\ViewModels\\EditEmployeeModel.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\ViewModels\\EditEmployeeModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwBsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:59:29.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Services\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:35:09.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeDetailsBase.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeDetailsBase.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\EmployeeDetailsBase.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeDetailsBase.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\EmployeeDetailsBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:07:06.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Models\\EmployeeProfile.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Models\\EmployeeProfile.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Models\\EmployeeProfile.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Models\\EmployeeProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:07:07.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeManagement.Web",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+              "RelativeToolTip": "EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-02T16:59:22.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\_Imports.razor",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\_Imports.razor",
+              "RelativeToolTip": "EmployeeManagement.Web\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T13:30:17.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Program.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAWwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:35:07.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagement.Models\\Employee.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:41:26.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeDetails.razor",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeDetails.razor",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\EmployeeDetails.razor",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeDetails.razor",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\EmployeeDetails.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T15:05:41.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:50:59.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Services\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Services\\IDepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Services\\IDepartmentRepository.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Services\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:45:25.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmployeeListBase.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeListBase.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\EmployeeListBase.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeListBase.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\EmployeeListBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:13:57.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Departement.cs",
+              "DocumentMoniker": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Models\\Departement.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Models\\Departement.cs",
+              "ToolTip": "C:\\Users\\Msi\\source\\repos\\EmployeeManagement.Web\\EmployeeManagement.Models\\Departement.cs",
+              "RelativeToolTip": "EmployeeManagement.Models\\Departement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:40:54.614Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
